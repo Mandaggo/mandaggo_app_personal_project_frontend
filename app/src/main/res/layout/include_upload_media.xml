@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@drawable/bg_card"
+    android:padding="16dp"
+    android:elevation="2dp">
+
+    <!-- 업로드 버튼 (왼쪽 상단) -->
+    <ImageButton
+        android:id="@+id/btnUpload"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:layout_gravity="start"
+        android:background="@android:color/transparent"
+        android:src="@drawable/ic_camera_button"
+    android:contentDescription="업로드 버튼"
+    android:scaleType="centerInside" />
+
+    <!-- 제목 -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="제목"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:layout_marginTop="16dp"/>
+
+    <EditText
+        android:id="@+id/etTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="연습 5일차"
+        android:maxLength="25"
+        android:inputType="text"
+        android:background="@drawable/bg_edittext"
+        android:padding="12dp"/>
+
+    <TextView
+        android:id="@+id/tvTitleCounter"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="end"
+        android:text="0/25"
+        android:textSize="12sp"
+        android:textColor="@android:color/darker_gray"
+        android:layout_marginTop="4dp"/>
+
+    <!-- 상세 설명 -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="상세 설명"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:layout_marginTop="12dp"/>
+
+    <EditText
+        android:id="@+id/etDescription"
+        android:layout_width="match_parent"
+        android:layout_height="100dp"
+        android:hint="상세 설명 입력"
+        android:inputType="textMultiLine"
+        android:gravity="top|start"
+        android:background="@drawable/bg_edittext_gray"
+        android:padding="12dp"/>
+</LinearLayout>

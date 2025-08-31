@@ -1,0 +1,64 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- 앱 전체 테마 (Material3) -->
+    <style name="Theme.Mandaggo_App_Personal_Project" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- 메인 컬러 -->
+        <item name="colorPrimary">#F9F9F9</item>
+        <item name="colorOnPrimary">#000000</item>
+
+        <!-- Secondary -->
+        <item name="colorSecondary">#F9F9F9</item>
+        <item name="colorOnSecondary">#000000</item>
+
+        <!-- 배경색 -->
+        <item name="android:statusBarColor">#F9F9F9</item>
+        <item name="android:navigationBarColor">#F9F9F9</item>
+
+        <!-- 상태바 흰색 / 아이콘 검정 -->
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+
+    <style name="NoActiveIndicator">
+        <item name="android:color">@android:color/transparent</item>
+    </style>
+
+    <!-- ✅ 텍스트 스타일 그대로 Material3 기준 유지 -->
+    <style name="Mandaggo.TitleText" parent="TextAppearance.Material3.TitleLarge">
+        <item name="fontFamily">@font/pretendard_bold</item>
+        <item name="android:textColor">#212121</item>
+        <item name="android:textSize">18sp</item>
+    </style>
+
+    <style name="Mandaggo.BodyText" parent="TextAppearance.Material3.BodyMedium">
+        <item name="fontFamily">@font/pretendard_regular</item>
+        <item name="android:textColor">#424242</item>
+        <item name="android:textSize">15sp</item>
+    </style>
+
+    <style name="Mandaggo.CaptionText" parent="TextAppearance.Material3.BodySmall">
+        <item name="fontFamily">@font/pretendard_light</item>
+        <item name="android:textColor">#757575</item>
+        <item name="android:textSize">13sp</item>
+    </style>
+
+    <style name="Mandaggo.Chip.Filter" parent="@style/Widget.Material3.Chip.Filter">
+        <!-- 배경색 (선택/비선택) -->
+        <item name="chipBackgroundColor">@color/selector_chip_background</item>
+
+        <!-- 텍스트 색상 -->
+        <item name="android:textColor">@color/selector_chip_text</item>
+
+        <!-- ✅ Stroke도 selector 적용 -->
+        <item name="chipStrokeWidth">1dp</item>
+        <item name="chipStrokeColor">@color/selector_chip_stroke</item>
+
+        <!-- 체크/아이콘 숨김 -->
+        <item name="checkedIconVisible">false</item>
+        <item name="chipIconVisible">false</item>
+        <item name="ensureMinTouchTargetSize">false</item>
+    </style>
+
+
+
+
+</resources>

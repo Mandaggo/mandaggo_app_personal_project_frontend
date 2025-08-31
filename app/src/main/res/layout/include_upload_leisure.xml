@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@drawable/bg_card"
+    android:padding="16dp"
+    android:elevation="2dp">
+
+    <!-- 활동 사진 업로드 -->
+    <ImageButton
+        android:id="@+id/btnUploadLeisure"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:layout_gravity="start"
+        android:background="@android:color/transparent"
+        android:src="@drawable/ic_camera_button"
+    android:contentDescription="여가/문화 사진 업로드"
+    android:scaleType="centerInside" />
+
+    <!-- 활동 제목 -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="활동 제목"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:layout_marginTop="16dp"/>
+
+    <EditText
+        android:id="@+id/etLeisureTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="예: 주말 등산, 전시회 관람"
+        android:maxLength="25"
+        android:inputType="text"
+        android:background="@drawable/bg_edittext"
+        android:padding="12dp"/>
+
+    <!-- 간단 활동 기록 -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="간단 기록"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:layout_marginTop="12dp"/>
+
+    <EditText
+        android:id="@+id/etLeisureDesc"
+        android:layout_width="match_parent"
+        android:layout_height="100dp"
+        android:hint="오늘 활동에 대한 간단한 기록을 작성하세요."
+        android:inputType="textMultiLine"
+        android:gravity="top|start"
+        android:background="@drawable/bg_edittext_gray"
+        android:padding="12dp"/>
+</LinearLayout>

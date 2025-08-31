@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+
+    <!-- 연한 주황 배경 -->
+    <solid android:color="#FFF3E0"/> <!-- 주황톤 밝은 배경 (#FFF3E0 정도) -->
+
+    <!-- 둥근 모서리 -->
+    <corners android:radius="8dp"/>
+
+    <!-- 버튼 패딩 -->
+    <padding
+        android:left="12dp"
+        android:top="6dp"
+        android:right="12dp"
+        android:bottom="6dp"/>
+</shape>
+

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F9F9F9"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- ✅ 연습 콘텐츠 (공통) -->
+        <include
+            android:id="@+id/includePracticeContent"
+            layout="@layout/include_practice_content" />
+
+        <!-- ✅ 모범 영상 (공통) -->
+        <include
+            android:id="@+id/includeReferenceVideo"
+            layout="@layout/include_reference_video" />
+
+
+        <!-- ✅ 업로드 영역 -->
+        <!-- MEDIA (음악/운동/공예/예술) -->
+        <include
+            android:id="@+id/includeUploadMedia"
+            layout="@layout/include_upload_media"
+            android:visibility="gone" />
+
+        <!-- TEXT (독서/학습) -->
+        <include
+            android:id="@+id/includeUploadText"
+            layout="@layout/include_upload_text"
+            android:visibility="gone" />
+
+        <!-- LEISURE (여가/문화) -->
+        <include
+            android:id="@+id/includeUploadLeisure"
+            layout="@layout/include_upload_leisure"
+            android:visibility="gone" />
+
+        <!-- ✅ AI 분석 버튼 (공통) -->
+        <Button
+            android:id="@+id/btnAnalyze"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="AI 분석하기"
+            android:layout_marginTop="24dp"
+            android:backgroundTint="#ED7732"
+            android:textColor="@android:color/white"
+            android:textStyle="bold"/>
+    </LinearLayout>
+</ScrollView>

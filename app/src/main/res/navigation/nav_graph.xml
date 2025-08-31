@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/nav_home">
+
+    <!-- 하단 네비게이션 5개 -->
+    <fragment
+        android:id="@+id/nav_home"
+        android:name="com.example.mandaggo_app_personal_project.ui.home.HomeFragment"
+        android:label="홈"
+        tools:layout="@layout/fragment_home"/>
+
+    <fragment
+        android:id="@+id/nav_study"
+        android:name="com.example.mandaggo_app_personal_project.ui.study.StudyFragment"
+        android:label="학습"
+        tools:layout="@layout/fragment_study"/>
+
+    <fragment
+        android:id="@+id/nav_group"
+        android:name="com.example.mandaggo_app_personal_project.ui.group.GroupFragment"
+        android:label="모임"
+        tools:layout="@layout/fragment_group"/>
+
+    <fragment
+        android:id="@+id/nav_point"
+        android:name="com.example.mandaggo_app_personal_project.ui.point.PointFragment"
+        android:label="포인트"
+        tools:layout="@layout/fragment_point"/>
+
+    <fragment
+        android:id="@+id/nav_profile"
+        android:name="com.example.mandaggo_app_personal_project.ui.profile.ProfileFragment"
+        android:label="내 정보"
+        tools:layout="@layout/fragment_profile"/>
+
+    <!-- ✅ AI 분석 관련 화면들 -->
+    <fragment
+        android:id="@+id/practiceFragment"
+        android:name="com.example.mandaggo_app_personal_project.ui.study.PracticeFragment"
+        android:label="연습하기"
+        tools:layout="@layout/fragment_practice">
+        <action
+            android:id="@+id/action_practiceFragment_to_analysisFragment"
+            app:destination="@id/analysisFragment"/>
+    </fragment>
+
+    <fragment
+        android:id="@+id/analysisFragment"
+        android:name="com.example.mandaggo_app_personal_project.ui.study.AnalysisFragment"
+        android:label="AI 분석"
+        tools:layout="@layout/fragment_analysis">
+        <action
+            android:id="@+id/action_analysisFragment_to_analysisLoadingFragment"
+            app:destination="@id/analysisLoadingFragment"/>
+    </fragment>
+
+    <fragment
+        android:id="@+id/analysisLoadingFragment"
+        android:name="com.example.mandaggo_app_personal_project.ui.study.AnalysisLoadingFragment"
+        android:label="분석 중"
+        tools:layout="@layout/fragment_analysis_loading">
+        <action
+            android:id="@+id/action_analysisLoadingFragment_to_analysisResultFragment"
+            app:destination="@id/analysisResultFragment"/>
+    </fragment>
+
+    <fragment
+        android:id="@+id/analysisResultFragment"
+        android:name="com.example.mandaggo_app_personal_project.ui.study.AnalysisResultFragment"
+        android:label="분석 결과"
+        tools:layout="@layout/fragment_analysis_result"/>
+</navigation>

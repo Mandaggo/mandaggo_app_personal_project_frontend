@@ -1,0 +1,20 @@
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- 은은한 그림자 -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="#11000000"/> <!-- 7% 투명한 블랙 -->
+            <corners android:radius="12dp"/>
+        </shape>
+    </item>
+
+    <!-- 카드 본체 -->
+    <item android:left="1dp" android:top="2dp">
+        <shape android:shape="rectangle">
+            <solid android:color="@android:color/white"/> <!-- 완전 화이트 -->
+            <corners android:radius="12dp"/>
+        </shape>
+    </item>
+
+</layer-list>
+

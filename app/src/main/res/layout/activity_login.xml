@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/white"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="32dp"
+        android:gravity="center_horizontal">
+
+        <!-- 로고 이미지 -->
+        <ImageView
+            android:id="@+id/imgLogo"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:src="@drawable/ic_mandaggo_logo"
+            android:contentDescription="@string/app_name"
+            android:layout_marginTop="40dp" />
+
+        <!-- 앱 이름 -->
+        <TextView
+            android:id="@+id/tvAppName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Mandaggo"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="#E67E22"
+            android:layout_marginTop="16dp" />
+
+        <!-- Username 입력 -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/tilUsername"
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Username"
+            android:layout_marginTop="32dp">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etUsername"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="textEmailAddress" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Password 입력 -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/tilPassword"
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Password"
+            android:layout_marginTop="16dp">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etPassword"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="textPassword" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- 로그인 버튼 -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnLogin"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="로그인"
+            android:textColor="@android:color/white"
+            android:backgroundTint="#E67E22"
+            android:layout_marginTop="24dp" />
+
+        <!-- 회원가입 하러가기 -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnSignup"
+            style="@style/Widget.MaterialComponents.Button.TextButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="회원가입 하러 가기"
+            android:textColor="#E67E22"
+            android:layout_marginTop="8dp" />
+
+        <!-- Divider -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_marginTop="24dp">
+
+            <View
+                android:layout_width="0dp"
+                android:layout_height="1dp"
+                android:layout_weight="1"
+                android:background="#DDDDDD"
+                android:layout_marginEnd="8dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="또는"
+                android:textColor="#888888"
+                android:textSize="14sp" />
+
+            <View
+                android:layout_width="0dp"
+                android:layout_height="1dp"
+                android:layout_weight="1"
+                android:background="#DDDDDD"
+                android:layout_marginStart="8dp" />
+        </LinearLayout>
+
+        <!-- 네이버 -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnNaver"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="네이버로 시작하기"
+            android:textColor="@android:color/white"
+            android:backgroundTint="#03C75A"
+            app:icon="@drawable/ic_naver_logo"
+            app:iconGravity="textStart"
+            app:iconTint="@null"
+            app:iconSize="30dp"
+            app:iconPadding="8dp"
+            android:layout_marginTop="24dp" />
+
+        <!-- 카카오 -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnKakao"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="카카오로 시작하기"
+            android:textColor="#000000"
+            android:backgroundTint="#FEE500"
+            app:icon="@drawable/ic_kakao_logo"
+            app:iconGravity="textStart"
+            app:iconTint="@null"
+            app:iconSize="30dp"
+            app:iconPadding="8dp"
+            android:layout_marginTop="12dp" />
+
+        <!-- 구글 -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnGoogle"
+            style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="구글로 시작하기"
+            android:textColor="#000000"
+            android:backgroundTint="#FFFFFF"
+            app:strokeColor="#DDDDDD"
+            app:strokeWidth="1dp"
+            app:icon="@drawable/ic_google_logo"
+            app:iconGravity="textStart"
+            app:iconTint="@null"
+            app:iconSize="24dp"
+            app:iconPadding="8dp"
+            android:layout_marginTop="12dp" />
+
+    </LinearLayout>
+</ScrollView>
+
+
+

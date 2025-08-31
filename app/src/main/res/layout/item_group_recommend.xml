@@ -1,0 +1,119 @@
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@android:color/white"
+    android:padding="12dp">
+
+    <!-- 썸네일 이미지 -->
+    <ImageView
+        android:id="@+id/groupThumbnail"
+        android:layout_width="60dp"
+        android:layout_height="60dp"
+        android:scaleType="centerCrop"
+        android:src="@drawable/sample_group1"
+    android:background="@drawable/bg_group_thumbnail"
+    android:contentDescription="모임 썸네일"
+    app:layout_constraintTop_toTopOf="parent"
+    app:layout_constraintStart_toStartOf="parent"/>
+
+    <!-- 모임 이름 -->
+    <TextView
+        android:id="@+id/groupName"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="한자·한문매일공부"
+        android:textStyle="bold"
+        android:textSize="15sp"
+        android:textColor="#222222"
+        android:ellipsize="end"
+        android:singleLine="true"
+        app:layout_constraintStart_toEndOf="@id/groupThumbnail"
+        app:layout_constraintTop_toTopOf="@id/groupThumbnail"
+        app:layout_constraintEnd_toStartOf="@id/groupActionBtn"
+        android:layout_marginStart="12dp"/>
+
+    <!-- 설명 -->
+    <TextView
+        android:id="@+id/groupDesc"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="생활한자 한시 한문 고사성어 등 천자문부터 시작합니다..."
+        android:textSize="13sp"
+        android:textColor="#666666"
+        android:maxLines="2"
+        android:ellipsize="end"
+        app:layout_constraintStart_toStartOf="@id/groupName"
+        app:layout_constraintTop_toBottomOf="@id/groupName"
+        app:layout_constraintEnd_toStartOf="@id/groupActionBtn"
+        android:layout_marginTop="4dp"/>
+
+    <!-- 메타 정보 (참여자 수 + 관심 주제) -->
+    <LinearLayout
+        android:id="@+id/groupMetaLayout"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginTop="6dp"
+        app:layout_constraintStart_toStartOf="@id/groupDesc"
+        app:layout_constraintTop_toBottomOf="@id/groupDesc">
+
+        <!-- 참여자 아이콘 -->
+        <ImageView
+            android:layout_width="16dp"
+            android:layout_height="16dp"
+            android:src="@drawable/ic_group_member"
+            app:tint="#999999"
+            android:contentDescription="참여자"/>
+
+        <!-- 참여자 수 -->
+        <TextView
+            android:id="@+id/groupMemberCount"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="1,965"
+            android:textSize="13sp"
+            android:textColor="#666666"
+            android:layout_marginStart="4dp"/>
+
+        <!-- 구분점 -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text=" · "
+            android:textSize="13sp"
+            android:textColor="#999999"
+            android:layout_marginHorizontal="4dp"/>
+
+        <!-- 관심 주제 -->
+        <TextView
+            android:id="@+id/groupInterest"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="내 관심주제: 시험/자격증"
+            style="@style/Mandaggo.BodyText"
+            android:textSize="13sp"
+            android:textColor="#000"/>
+    </LinearLayout>
+
+    <!-- 가입 버튼 -->
+    <TextView
+        android:id="@+id/groupActionBtn"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="가입"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:textColor="#FF6B00"
+    android:background="@drawable/bg_join_button"
+    android:gravity="center"
+    android:paddingHorizontal="12dp"
+    android:paddingVertical="6dp"
+    app:layout_constraintEnd_toEndOf="parent"
+    app:layout_constraintTop_toTopOf="@id/groupName"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
+
+
